@@ -1,0 +1,1994 @@
+.split-pane-divider {
+   -fx-background-color: transparent;
+}
+
+.button {
+    -fx-background-color: transparent;
+}
+
+.list-cell
+{
+  -fx-font: 14pt "Arial";
+}
+
+#first-button {
+    -fx-background-radius: 50%;
+    -fx-min-width: 80px;
+    -fx-min-height: 80px;
+    -fx-max-width: 80px;
+    -fx-max-height: 80px;
+    -fx-background-size: cover;
+}
+
+
+/* .welcomePage {
+  background-color: #f5112f;
+  -fx-font-family: Arial, Helvetica, sans-serif;
+} */
+
+/* .welcomePage .header {
+  /* -fx-background-color: black;
+  -fx-pref-width: 300px;
+  -fx-pref-height: 100px;
+  
+} */
+
+/* .welcomePage .header .headerText {
+  -fx-font-size: 2.5em;
+  -fx-padding: -40px 0 0 20px;
+  -fx-font-family: Arial, Helvetica, sans-serif;
+  -fx-font-weight:bold;
+  -fx-font-stretch: expanded; */
+  /* -fx-background-color: blue; */
+  /* -fx-text-align: justify; */
+  /* -fx-border-color: black; */
+/* } */
+
+/* .welcomePage .header .headerSubtext {
+  -fx-font-size: 1em;
+  -fx-padding: -60px 0 0 21px;
+  -fx-font-family: Arial, Helvetica, sans-serif;
+  -fx-font-weight:bold;
+  -fx-font-stretch: expanded;
+  -fx-pref-height:0px;
+  -fx-text-align: justify;
+  -fx-border-color: black;
+} */
+
+/* .welcomePage .buttonContainer {
+  -fx-padding: 18px 0 0 -5px;
+  -fx-cursor: pointer;
+} */
+
+/* .welcomePage .tutorialButton {
+  -fx-pref-width: 27px;
+  -fx-pref-height: 25px; */
+  /* -fx-margin: 20px 0 0 0; */
+  /* -fx-padding: 0 0 0 0;
+  -fx-border-color: #f5112f;
+  -fx-border-width: 2.5px;
+  -fx-border-radius: 60px;
+  -fx-text-fill: #f5112f;
+  -fx-font-size: 1.5em;
+  -fx-font-weight: bold;
+} */
+
+/* .welcomePage .userInput {
+  -fx-text-fill:#ab9b9d;
+  -fx-font-style: italic;
+  -fx-background-color: transparent;
+
+} */
+
+/* .welcomePage .centerInput {
+  -fx-padding: 0 0 0 20px;
+} */
+
+/* .welcomePage .inputContainer {
+  -fx-alignment: center;
+  -fx-border-radius: 30px;
+  -fx-border-width: 0.5px;
+  -fx-border-color: rgb(176, 169, 169);
+} */
+
+/* .welcomePage .buttons {
+  -fx-hgap: 40px;
+  -fx-vgap: 40px;
+  -fx-padding: 50px 0 0 50px;
+  -fx-pref-width: 35px;
+} */
+/* .welcomePage .buttons .buttonImg {
+  -fx-spacing: 500px;
+  -fx-cursor: pointer;
+} */
+
+/* .welcomePage .buttons .newRecipe {
+  -fx-padding: -20px 0 0 0;
+} */
+
+/* Styling for weeklyDinnerList page */
+.weeklyDinnerContainer .weeklyChild {
+}
+
+.weeklyDinnerContainer .scrollerContainer {
+  -fx-pref-height: 520px;
+  -fx-pref-width: 400px;
+  -fx-max-width: 400px;
+  -fx-min-width: 400px;
+  -fx-translate-x: 20px;
+  -fx-translate-y: 60px;
+}
+
+.weeklyDinnerContainer .buttonDinnerNew {
+  -fx-pref-height: 40px;
+  -fx-pref-width: 170px;
+  -fx-font-size: 1.1em;
+  -fx-background-radius: 50px;
+  -fx-background-color: #f5112f;
+  -fx-translate-x: 461px;
+  -fx-translate-y: 85px;
+}
+
+.weeklyDinnerContainer .buttonDinnerNew:hover {
+  -fx-background-radius: 60px;
+  -fx-background-color: rgb(200, 27, 47);
+}
+
+.weeklyDinnerContainer .weeklyChild .weeklyHeader {
+  -fx-background-color: #f5112f;
+  -fx-font-size: 1.3em;
+  -fx-font-weight: bold;
+  /* -fx-max-width: 50px;
+  -fx-min-width: 50px; */
+}
+
+.weeklyDinnerContainer .weeklyChild .weeklyFooter {
+  -fx-padding: 0 0 0 26px;
+}
+.weeklyDinnerContainer .weeklyChild .weeklyHeader Label {
+  -fx-text-fill: #ffffff;
+}
+
+.weeklyDinnerContainer .weeklyChild .weeklyScrollerContainer {
+  -fx-background-color: black;
+}
+
+.weeklyDinnerContainer .scroller {
+  /* -fx-background-color: rgb(244, 236, 236); */
+  -fx-border-color: rgb(198, 186, 186);
+  -fx-border-radius: 5px;
+  -fx-background: transparent;
+  /* -fx-effect: dropshadow(gaussian, rgba(0,0,0,1), 5, 0, 0, 0); */
+}
+
+.weeklyDinnerContainer .scroller .scrollerButton{
+  /* -fx-background-color: rgb(244, 236, 236); */
+  -fx-border-color: rgb(198, 186, 186);
+  -fx-pref-width: 440px;
+  -fx-min-height:50px;
+  -fx-pref-height:50px;
+  -fx-max-height: 50px;
+  -fx-alignment: center;
+  -fx-font-size: 1.65em;
+  -fx-cursor: hand;
+  /* -fx-effect: dropshadow(gaussian, rgba(0,0,0,1), 5, 0, 0, 0); */
+}
+
+.weeklyDinnerContainer .scroller .scrollerButton:hover {
+  -fx-font-size: 1.75em;
+  -fx-cursor: hand;
+}
+
+.weeklyDinnerContainer .selectedDinner {
+  -fx-background-color: #f5112f;
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.75em;
+}
+
+.weeklyDinnerContainer .noDinnersNotifyContainer {
+  -fx-pref-width: 300px;
+  -fx-max-width: 300px;
+  -fx-min-height: 60px;
+  -fx-max-height: 60px;
+  -fx-translate-x: 40px;
+  -fx-translate-y: 120px;
+}
+
+.weeklyDinnerContainer .scroller .noDinnersNotify{
+  -fx-pref-width: 300px;
+  -fx-padding: 10px 0 0px 0;
+  -fx-alignment: center;
+  -fx-font-size: 1.4em;
+  -fx-text-fill: rgb(198, 186, 186)
+  /* -fx-effect: dropshadow(gaussian, rgba(0,0,0,1), 5, 0, 0, 0); */
+}
+
+.weeklyDinnerContainer .scroller .noDinnersButton {
+  -fx-font-size: 1.2em;
+  -fx-pref-width: 300px;
+  -fx-padding: 10px 0 0 0;
+  -fx-text-fill: rgb(198, 186, 186);
+  -fx-transition-duration: 0.3s;
+}
+
+.weeklyDinnerContainer .scroller .noDinnersButton:hover {
+  -fx-text-fill: rgb(61, 58, 58);
+  -fx-underline: true;
+  -fx-font-size: 1.3em;
+  -fx-cursor: hand;
+}
+
+.weeklyDinnerContainer {
+  -fx-font-family: Tahoma;
+}
+
+.weeklyDinnerContainer .newDinnersButton {
+  -fx-translate-y: 380px;
+  -fx-translate-x: 125px;
+  -fx-background-color: #f5112f;
+  -fx-cursor: hand;
+  -fx-text-fill: #ffffff;
+  -fx-background-radius: 10px;
+  -fx-pref-height: 30px;
+  -fx-pref-width: 160px;
+
+}
+
+.weeklyDinnerContainer .newDinnersButton:hover {
+  -fx-background-color: #c51b32;
+  -fx-background-radius: 15px;
+  -fx-font-weight: bold;
+  -fx-font-size: 0.85em;
+
+}
+
+/* Styling for CreateNewDinnerList page */
+
+.createNewList .listContainer {
+  /* -fx-background-color: black; */
+}
+
+.createNewList {
+  -fx-font-family: Tahoma;
+}
+
+.createNewList .listContainer .weeklyFooter {
+  -fx-padding: 0 0 0 26px;
+}
+
+.createNewList .listContainer .weeklyHeader {
+  -fx-padding: 0 0 0 0;
+  -fx-alignment: center;
+}
+
+.createNewList .listContainer .weeklyHeader {
+  -fx-background-color: #f5112f;
+  -fx-font-size: 1.2em;
+  -fx-font-weight: bold;
+}
+
+.createNewList .listContainer .weeklyHeader Label {
+  -fx-text-fill: #ffffff;
+}
+
+.createNewList .listContainer .createDinnerBackground {
+  -fx-background-color: #ffffff;
+}
+
+.createNewList .createDinnerOptions {
+  -fx-border-color: rgb(222, 205, 205);
+  -fx-border-width: 2px;
+  -fx-background: transparent;
+  -fx-border-radius: 2px;
+  -fx-pref-width: 580px;
+  -fx-pref-height: 620px;
+}
+
+.createNewList .createDinnerOptions HBox {
+  /* -fx-background-color: grey; */
+  /* -fx-min-width: 50px;
+  -fx-min-height: 20px;
+  -fx-max-height: 20px;
+  -fx-max-width: 50px;
+  -fx-pref-width: 50px;
+  -fx-pref-height: 20px; */
+  -fx-border-width: 20 20 20px 20;
+  /* -fx-border-color: rgb(255, 255, 255);
+  -fx-border-style: null null solid null; */
+}
+
+.createNewList .createDinnerOptions HBox > .optionLabel {
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-border-color: #ffffff;
+  -fx-background-radius: 2px;
+  -fx-pref-width: 280px;
+  -fx-pref-height: 50px;
+  -fx-background-color: #f5112f;
+
+}
+
+.createNewList .createDinnerOptions HBox > .optionLabel > Label {
+  -fx-padding: 6px 0 0 0;
+  -fx-font-size: 1em;
+  -fx-font-weight: bold;
+  -fx-text-fill: #ffffff;
+
+}
+
+
+.createNewList .createDinnerOptions HBox > .comboBoxContainer {
+  /* -fx-background-color: grey; */
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-pref-width: 300px;
+  -fx-border-width: 2px;
+  -fx-border-color: rgb(222, 205, 205);
+  -fx-background: transparent;
+  /* -fx-background-color: brown; */
+}
+
+.createNewList .createDinnerOptions HBox > .comboBoxContainer > .choiceBox > .options {
+  -fx-font-size: 0.5em;
+}
+.createNewList .createDinnerOptions HBox > .comboBoxContainer > .choiceBox {
+  -fx-background-color: #ede2e2;
+  /* -fx-min-width: 90px;
+  -fx-pref-width: 70px;
+  -fx-max-width: 70px; */
+  -fx-border-width: 2px;
+  -fx-border-color: rgb(222, 205, 205);
+  -fx-background-radius: 20px;
+  -fx-border-radius: 20px;
+  -fx-pref-width: 180px;
+  -fx-pref-height: 25px;
+  -fx-min-height: 25px;
+  -fx-max-height: 25px;
+  -fx-font-size: 1em;
+  -fx-transition-duration: 0.3s;
+
+  /* -fx-background-color: black; */
+
+}
+
+.createNewList .createDinnerOptions HBox > .comboBoxContainer > .choiceBox:hover {
+  -fx-background-color:#d3c7c7
+}
+
+.createNewList .createDinnerOptions HBox > .comboBoxContainer > .choiceBox .label {
+  -fx-font-family: Verdana;
+  -fx-alignment: center;
+  -fx-font-style: italic;
+  -fx-padding: 0 0 2px 0;
+}
+
+.createNewList .createDinnerOptions HBox > .comboBoxContainer > .choiceBox .context-menu {
+  -fx-background-radius: 5px;
+  -fx-border-radius: 5px;
+  -fx-alignment: center-left;
+  -fx-border-color: rgb(222, 205, 205);
+  -fx-border-width: 1.5px;
+  -fx-max-height: 150px;
+  -fx-min-height: 70px;
+  -fx-pref-height: 150px;
+  -fx-translate-y: 0px;
+  -fx-translate-x: 5px;
+}
+
+.createNewList .createDinnerOptions .namePrompt {
+  -fx-background-color: #f5112f;
+}
+.createNewList .createDinnerOptions .namePrompt Label {
+  -fx-pref-width: 200px;
+  -fx-padding: 30px 0 30px 30px;
+  -fx-font-size: 0.9em;
+  -fx-font-weight: bold;
+  -fx-text-fill: #ffffff;
+}
+
+.createNewList .createDinnerOptions .namePrompt TextField {
+  -fx-background-color: #ffff;
+  -fx-pref-height: 20px;
+  -fx-pref-width: 150px;
+  -fx-font-size: 0.9em;
+  -fx-translate-x: 180px;
+  -fx-translate-y: 20px;
+  -fx-text-align: center;
+  -fx-background-radius: 15px;
+  -fx-background-color:#ede2e2;
+  -fx-border-style: solid;
+  -fx-border-width: 1.5px;
+  -fx-border-color: rgb(222, 205, 205);
+  -fx-border-radius: 15px;
+}
+
+.createNewList .createDinnerOptions HBox > .mealLabel {
+  -fx-border-style: solid none none none;
+  -fx-border-color: #ffffff;
+  -fx-background-radius: 2px;
+  -fx-pref-width: 380px;
+  -fx-pref-height: 50px;
+  -fx-background-color: #f5112f;
+
+}
+
+.createNewList .createDinnerOptions HBox > .mealLabel Label {
+  -fx-text-fill:#ffffff;
+  -fx-font-weight: bold;
+  -fx-font-size: 1em;
+  -fx-translate-x: -4px;
+  -fx-translate-y: 12px;
+  -fx-pref-width: 77px;
+
+}
+
+.createNewList .createDinnerOptions HBox > .mealChoiceContainer {
+  /* -fx-background-color: grey; */
+  -fx-border-style: solid none none none;
+  -fx-pref-width: 2000px;
+  -fx-pref-height: 150px;
+  -fx-max-height: 150px;
+  -fx-min-height: 40px;
+  -fx-border-width: 1.5px;
+  -fx-border-color: rgb(222, 205, 205);
+  -fx-background: transparent;
+  /* -fx-background-color: brown; */
+}
+
+.createNewList .createDinnerOptions HBox > .mealChoiceContainer > .choiceBox {
+  -fx-background-color: #ede2e2;
+  -fx-translate-y: 3.5px;
+  -fx-pref-width: 150px;
+  -fx-border-radius: 15px;
+  -fx-background-radius: 15px;
+  -fx-border-style: solid;
+  -fx-border-width: 2px;
+  -fx-border-color:rgb(222, 205, 205);
+}
+
+.createNewList .createDinnerOptions HBox > .mealChoiceContainer > .choiceBox .context-menu {
+  -fx-pref-height: 100px;
+  -fx-pref-width: 300px;
+}
+
+.createNewList .createDinnerOptions HBox > .mealChoiceContainer > .choiceBox:hover {
+  -fx-background-color:#d3c7c7
+}
+
+.createNewList .createDinnerOptions .submitPanel {
+  -fx-border-style: solid hidden hidden hidden;
+  -fx-pref-height: 140px;
+  -fx-border-width: 1.5px;
+  -fx-border-color: rgb(222, 205, 205);
+}
+
+.createNewList .createDinnerOptions .submitContainer {
+  -fx-pref-width: 180px;
+  -fx-pref-height: 100px;
+  -fx-translate-x: 50px;
+  -fx-translate-y: 40px;
+}
+
+.createNewList .createDinnerOptions .submitContainer .submitButton {
+  -fx-background-color: #f5112f;
+  -fx-pref-width: 180px;
+  -fx-pref-height: 40px;
+  -fx-translate-x: 0px;
+  -fx-translate-y: 18px;
+  -fx-background-radius: 6px;
+  -fx-text-fill: #ffffff;
+  -fx-font-weight: bold;
+  -fx-font-size: 0.85em;
+  
+}
+
+.createNewList .createDinnerOptions .submitContainer .success {
+  -fx-background-color: #59d559;
+  -fx-max-width: 140px;
+  -fx-pref-width: 140px;
+  -fx-min-width: 140px;
+  -fx-pref-height: 30px;
+  -fx-translate-x: 21px;
+  -fx-translate-y: -75px;
+  -fx-background-radius: 6px;
+  -fx-text-fill: #ffffff;
+  -fx-font-weight: bold;
+  -fx-font-size: 0.85em;
+  -fx-wrap-text: true;
+  -fx-alignment: center;
+}
+
+.createNewList .createDinnerOptions .submitContainer .successSubmit {
+  -fx-background-color: #59d559;
+}
+
+.createNewList .createDinnerOptions .submitContainer .failSubmit {
+  -fx-wrap-text: true;
+  -fx-background-color: #b10b0b;
+}
+
+.createNewList .createDinnerOptions .submitContainer .successLabel {
+  -fx-text-fill: #ffffff;
+}
+
+.createNewList .createDinnerOptions .submitContainer .submitButton:hover {
+  -fx-cursor: hand;
+  -fx-background-color:#ba1e33;
+  
+}
+
+.createNewList .createDinnerOptions .backButton {
+  -fx-cursor: hand;
+  -fx-translate-y: 118px;
+  -fx-pref-width: 132px;
+  -fx-font-size: 0.75em;
+  /* -fx-translate-y: 110px;
+  -fx-pref-width: 152px;
+  -fx-font-size: 0.95em; */
+  -fx-background-color: #eadfdf;
+  -fx-background-radius: 10px;
+  -fx-text-fill: rgb(79, 74, 74);
+  -fx-wrap-text: true;
+  -fx-translate-x: 75px;
+  
+}
+
+.createNewList .createDinnerOptions .backButton:hover {
+  -fx-translate-x: 64px;
+  -fx-translate-y: 110px;
+  -fx-pref-width: 152px;
+  -fx-font-size: 0.85em;
+  -fx-background-color: #d2c7c7;
+  -fx-background-radius: 15px;
+  -fx-text-fill: rgb(0, 0, 0);
+  
+}
+
+/* Styling for dailyDinner */
+
+.dailyDinner {
+  -fx-font-family: Tahoma;
+}
+
+.dailyDinner .listContainer .weeklyFooter {
+  -fx-padding: 0 0 0 26px;
+}
+
+.dailyDinner .listContainer .weeklyHeader {
+  -fx-padding: 0 0 0 0;
+  -fx-alignment: center;
+}
+
+.dailyDinner .listContainer .weeklyHeader {
+  -fx-background-color: #f5112f;
+  -fx-font-size: 1.5em;
+  -fx-font-weight: bold;
+}
+
+.dailyDinner .listContainer .weeklyHeader Label {
+  -fx-text-fill: #ffffff;
+}
+
+/* amogus */
+
+.weeklyDinnerContainer .dayList {
+  /* -fx-background-color: grey; */
+  -fx-background: transparent;
+  -fx-padding: 0 0 0 -2px;
+  -fx-pref-height: 245px;
+  -fx-min-height: 245px;
+  -fx-max-height: 245px;
+  -fx-pref-width: 172px;
+  -fx-max-width: 172px;
+  -fx-min-width: 172px;
+  -fx-translate-x: 60px;
+  -fx-translate-y: 200px;
+  -fx-background-radius: 5px;
+  -fx-border-radius: 5px;
+  -fx-border-style: solid;
+  -fx-border-color: rgb(162, 156, 156);
+}
+
+.weeklyDinnerContainer .day {
+  
+  -fx-alignment: center-left;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-font-size: 1.9em;
+  -fx-min-height: 25px;
+  -fx-padding: 0 0 0 10px;
+  -fx-min-width: 174px;
+  -fx-border-color: rgb(162, 156, 156);
+  /* -fx-border-style: solid; */
+  -fx-border-radius: 5px;
+}
+
+.weeklyDinnerContainer .highlighted {
+  -fx-background-color: #f5112f;
+  -fx-text-fill: #ffffff;
+}
+.weeklyDinnerContainer .day:hover {
+  -fx-font-size: 2em;
+  -fx-cursor: hand;
+}
+
+.weeklyDinnerContainer .selected {
+  -fx-background-color: rgb(211, 195, 195);
+  -fx-text-fill: black; 
+}
+
+/* amogus */
+
+.dailyDinner .dayList {
+  /* -fx-background-color: grey; */
+  -fx-background: transparent;
+  -fx-padding: 0 0 0 -2px;
+  -fx-pref-height: 245px;
+  -fx-min-height: 245px;
+  -fx-max-height: 245px;
+  -fx-pref-width: 145px;
+  -fx-max-width: 145px;
+  -fx-min-width: 145px;
+  -fx-translate-x: 100px;
+  -fx-translate-y: 140px;
+  -fx-background-radius: 5px;
+  -fx-border-radius: 5px;
+  -fx-border-style: solid;
+  -fx-border-color: rgb(162, 156, 156);
+}
+
+.dailyDinner .listContainer .dayList .day {
+  
+  -fx-alignment: center-left;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-font-size: 1.9em;
+  -fx-min-height: 25px;
+  -fx-padding: 0 0 0 10px;
+  -fx-min-width: 148px;
+  -fx-border-color: rgb(162, 156, 156);
+  /* -fx-border-style: solid; */
+  -fx-border-radius: 5px;
+}
+
+.dailyDinner .listContainer .dayList .day:hover {
+  -fx-font-weight: bold;
+  -fx-cursor: hand;
+}
+
+.dailyDinner .listContainer .dayList .selected {
+  -fx-background-color: rgb(211, 195, 195); 
+  -fx-font-weight: bold;
+}
+
+/* Weekly dinner page */
+.weeklyDinnerContainer .dayDinners {
+  -fx-border-color: rgb(162, 156, 156);
+  -fx-translate-x: 100px;
+  -fx-translate-y: 60px;
+  -fx-border-radius: 5px;
+  -fx-pref-width: 359px;
+  -fx-min-width: 359px;
+  -fx-max-width: 359px;
+  -fx-pref-height: 520px;
+  -fx-min-height: 520px;
+  -fx-max-height: 520px;
+  -fx-border-style: solid;
+}
+
+.weeklyDinnerContainer .dayDinners .dayDinnerContainer .noRecipes {
+  -fx-max-width: 250px;
+  -fx-min-height: 50px;
+  -fx-translate-y: 90px;
+  -fx-translate-x: 70px;
+  /* -fx-border-radius: 10px;
+  -fx-border-color: rgb(162, 156, 156); */
+}
+
+.weeklyDinnerContainer .dayDinners .dayDinnerContainer .noRecipes .noLabel {
+  -fx-text-fill: rgb(198, 186, 186);
+  -fx-translate-x: 7px;
+  -fx-translate-y: 15px;
+  -fx-alignment: center;
+  -fx-font-size: 1.35em;
+}
+
+.weeklyDinnerContainer .dayDinners .selectedDay {
+  -fx-alignment: center;
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.5em;
+  -fx-padding: 0px 0 0 0;
+  -fx-pref-width: 359px;
+  -fx-background-color: #f5112f;
+  /* -fx-translate-x: 105px; */
+  -fx-background-radius: 5px 5px 0 0;
+  -fx-border-radius: 0;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-pref-height: 30px;
+  -fx-border-color: rgb(162, 156, 156);
+}
+
+.weeklyDinnerContainer .dayDinners .meal {
+  -fx-padding: 10px 0 10px 10px;
+}
+
+.weeklyDinnerContainer .dayDinners .meal .dinnerName {
+  -fx-font-weight: normal;
+  -fx-font-size: 1.3em;
+  -fx-background-color: #f5112f;
+  -fx-text-fill: #ffffff;
+  -fx-background-radius: 15px;
+  -fx-translate-y: 2px;
+  -fx-translate-x: 10px;
+  -fx-padding: 2px 5px 2px 5px;
+  -fx-min-width: 220px;
+}
+
+.weeklyDinnerContainer .dayDinners .meal .recipe {
+  -fx-translate-x: 12px;
+  -fx-translate-y: 10px;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-padding: 0 0 2px 0;
+  -fx-pref-width: 300px;
+  -fx-max-width: 300px;
+  -fx-min-width: 300px;
+}
+
+.weeklyDinnerContainer .dayDinners .meal .recipe .recipeTitle {
+  -fx-alignment: center-right;
+  -fx-min-width: 75px;
+  -fx-font-size: 1.4em; 
+}
+
+.weeklyDinnerContainer .recipeName {
+  -fx-alignment: center-right;
+  -fx-min-width: 150px;
+  -fx-font-size: 0.8em;
+  -fx-translate-y: 5px;
+  -fx-translate-x: 15px;
+}
+/* attempt ends here */
+.dailyDinner .dayDinners {
+  -fx-border-color: rgb(162, 156, 156);
+  -fx-translate-x: 332px;
+  -fx-translate-y: -200px;
+  -fx-border-radius: 5px;
+  -fx-pref-width: 359px;
+  -fx-min-width: 359px;
+  -fx-max-width: 359px;
+  -fx-pref-height: 420px;
+  -fx-min-height: 420px;
+  -fx-border-style: solid;
+}
+
+.dailyDinner .dayDinners .dayDinnerContainer .noRecipes {
+  -fx-max-width: 220px;
+  -fx-min-height: 140px;
+  -fx-translate-y: 70px;
+  -fx-translate-x: 19px;
+  -fx-border-radius: 5px;
+  -fx-border-color: rgb(162, 156, 156);
+}
+
+.dailyDinner .dayDinners .dayDinnerContainer .noRecipes .noLabel {
+  -fx-translate-x: 7px;
+  -fx-translate-y: 12px;
+  -fx-font-size: 1.15em;
+}
+
+.dailyDinner .dayDinners .dayDinnerContainer .noRecipes .createButton {
+  -fx-translate-x: 30px;
+  -fx-translate-y: 40px;
+  -fx-font-size: 1.2em;
+  -fx-background-color: rgb(224, 210, 210);
+  -fx-pref-width: 160px;
+  -fx-min-width: 160px;
+  -fx-max-width: 160px;
+  -fx-max-height: 30px;
+  -fx-min-height: 30px;
+  -fx-pref-height: 30px;
+}
+
+.dailyDinner .dayDinners .dayDinnerContainer .noRecipes .createButton:hover {
+  -fx-background-color: rgb(188, 169, 169);
+  -fx-min-height: 35px;
+  -fx-font-weight: bold;
+  -fx-font-size: 1.1em;
+  -fx-background-radius: 15px;
+  -fx-cursor: hand;
+}
+
+
+
+.dailyDinner .dayDinners .selectedDay {
+  -fx-alignment: center;
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.3em;
+  -fx-padding: 0px 0 0 0;
+  -fx-pref-width: 359px;
+  -fx-background-color: #f5112f;
+  /* -fx-translate-x: 105px; */
+  -fx-background-radius: 5px;
+  -fx-border-radius: 4px;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-pref-height: 30px;
+  -fx-border-color: rgb(162, 156, 156);
+}
+
+.dailyDinner .dayDinners .meal {
+  -fx-padding: 5px 0 5px 10px;
+}
+
+.dailyDinner .dayDinners .meal .dinnerName {
+  -fx-font-weight: normal;
+  -fx-font-size: 0.9em;
+  -fx-background-color: #f5112f;
+  -fx-text-fill: #ffffff;
+  -fx-background-radius: 8px;
+  -fx-translate-y: 2px;
+  -fx-translate-x: 10px;
+  -fx-padding: 2px 5px 2px 5px;
+  -fx-min-width: 220px;
+}
+
+.dailyDinner .dayDinners .meal .recipe {
+  -fx-translate-x: 12px;
+  -fx-translate-y: 5px;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-padding: 0 0 2px 0;
+  -fx-pref-width: 210px;
+  -fx-max-width: 210px;
+  -fx-min-width: 210px;
+}
+
+.dailyDinner .dayDinners .meal .recipe .recipeTitle {
+  -fx-alignment: center-right;
+  -fx-min-width: 60px; 
+}
+
+.dailyDinner .dayDinners .meal .recipe .recipeName {
+  -fx-alignment: center-right;
+  -fx-min-width: 150px;
+  -fx-font-size: 0.7em;
+}
+
+.dailyDinner .backButton {
+  -fx-translate-y: -90px;
+  -fx-translate-x: 80px;
+  -fx-font-size: 1.1em;
+}
+
+.dailyDinner .backButton:hover {
+  -fx-cursor: hand;
+  -fx-background-color: rgb(211, 200, 200);
+  -fx-background-radius: 10px;
+  -fx-underline: true;
+  -fx-font-size: 1.2em;
+  -fx-translate-x: 75px;
+}
+
+.adminPanel .header {
+  -fx-background-color: #f5112f;
+  -fx-pref-width: 400px;
+  -fx-pref-height: 100px;
+  -fx-min-height: 100px;
+}
+
+.adminPanel .header Label {
+  -fx-text-fill: #ffffff;
+}
+
+.adminPanel .headerText {
+  -fx-translate-y: -1px;
+  -fx-font-size: 3.5em;
+  -fx-padding: 0 0 0 10px;
+}
+
+.adminPanel .headerSubtext {
+  -fx-translate-y: -5px;
+  -fx-font-size: 1.8em;
+  -fx-padding: 0 0 0 20px;
+}
+
+.adminPanel .headerImg {
+  -fx-translate-x: 0px;
+  -fx-translate-y: -8px;
+}
+
+.adminPanel .headerImg {
+  -fx-max-width: 20px;
+  -fx-min-width: 20px;
+  -fx-pref-width: 20px;
+}
+
+.adminPanel .main {
+  -fx-pref-width: 1280px;
+  -fx-pref-height: 550px;
+  -fx-max-height: 550px;
+  -fx-min-height: 550px;
+  -fx-background-color: #ffffff;
+}
+
+.adminPanel .addDeleteContainer {
+  -fx-border-style: solid;
+  -fx-max-width: 250px;
+  -fx-translate-x: 960px;
+  -fx-translate-y: 180px;
+  -fx-pref-height: 200px;
+  -fx-min-height: 200px;
+  -fx-max-height: 200px;
+  -fx-border-color: #c4b8b8;
+  -fx-border-radius: 10px;
+  -fx-border-width: 1px;
+  -fx-font-size: 1.3em;
+}
+
+.adminPanel .addDeleteContainer Button:hover {
+  -fx-background-radius: 15px;
+}
+
+.adminPanel .addDeleteContainer Button {
+  -fx-translate-x: 55px;
+  -fx-translate-y: 50px;
+  -fx-min-width: 140px;
+  -fx-max-width: 140px;
+  -fx-max-height: 40px;
+  -fx-min-height: 40px;
+  -fx-text-fill: #ffffff;
+  -fx-translate-y: 10px;
+  -fx-font-size: 1.2em;
+  -fx-background-radius: 10px;
+}
+
+.adminPanel .addDeleteContainer .addUser {
+  -fx-translate-y: -5px;
+  -fx-background-color: rgb(68, 205, 68);
+  -fx-cursor: hand;
+}
+
+.adminPanel .addDeleteContainer .addUser:hover {
+  -fx-background-color: rgb(97, 201, 97);
+}
+
+.adminPanel .addDeleteContainer .deleteUser {
+  -fx-translate-y: 5px;
+  -fx-background-color: rgb(144, 42, 42);
+  -fx-cursor: hand;
+}
+
+.adminPanel .addDeleteContainer .deleteUser:hover {
+  -fx-background-color: rgb(169, 35, 35);
+  -fx-cursor: hand;
+}
+
+.adminPanel .footer {
+  -fx-background-color: #f5112f;
+  -fx-pref-height: 70px;
+}
+
+.adminPanel .backButton {
+  -fx-background-color: #ffffff;
+  -fx-translate-x: 117.5px;
+  -fx-pref-width: 165px;
+  -fx-translate-y: 21px;
+  -fx-padding: 5px 0px 5px 0px;
+  -fx-background-radius: 5px;
+  -fx-font-family: Arial;
+}
+
+.adminPanel .backButton:hover {
+  -fx-background-color: #ccc0c0;
+  -fx-background-radius: 10px;
+  -fx-cursor: hand;
+}
+
+.adminPanel .textFieldContent {
+  -fx-translate-y: 900px;
+  -fx-background-color: black;
+}
+
+.adminPanel .addMenu {
+  -fx-border-style: solid;
+  -fx-border-color: rgb(220, 207, 207);
+  -fx-background-color: #ffffff;
+  -fx-border-radius: 5px;
+  -fx-pref-width: 220px;
+  -fx-pref-height: 260px;
+  -fx-min-height: 260px;
+  /* -fx-translate-x: 975px; */
+  -fx-translate-x: 1280px;
+  -fx-translate-y: -650px;
+}
+
+.adminPanel .addUserHeader {
+  -fx-padding: 5px 0 5px 5px;
+  -fx-pref-width: 220px;
+  -fx-background-color: rgb(68, 205, 68);
+  -fx-background-radius: 5px 5px 0 0;
+
+}
+
+.adminPanel .addUserText {
+  -fx-font-size: 1.5em;
+  -fx-translate-x: 3px;
+  -fx-translate-y: 3px;
+  -fx-text-fill: #ffffff;
+  -fx-translate-y: -0px;
+
+}
+
+.adminPanel .addFieldContainer {
+  -fx-border-style: solid hidden hidden hidden;
+  -fx-border-color: rgb(220, 207, 207);
+  -fx-min-height: 40px;
+  -fx-max-height: 40px;
+}
+
+.adminPanel .fieldLabel {
+  -fx-min-width: 84px;
+  -fx-padding: -2px 0 0 4px;
+  -fx-min-height: 40px;
+  -fx-font-size: 1.2em;
+
+}
+
+.adminPanel .fieldText {
+  -fx-font-size: 1.1em;
+  -fx-translate-x: 4px;
+  -fx-background-color: rgb(247, 242, 242);
+  -fx-background-radius: 10px;
+  -fx-pref-height: 30px;
+  -fx-translate-y: 5px;
+  -fx-pref-width: 120px;
+  /* -fx-border-style: hidden hidden hidden solid;
+  -fx-border-color: rgb(220, 207, 207); */
+}
+
+.adminPanel .closeMenu {
+  -fx-translate-y: 0.5px;
+  -fx-translate-x: 58px;
+  -fx-max-width: 25px;
+  -fx-min-width: 25px;
+  -fx-min-height: 25px;
+  -fx-max-height: 25px;
+  -fx-cursor: hand;
+}
+
+.adminPanel .notifyContainer {
+  -fx-max-height: 20px;
+}
+
+.adminPanel .addUserButton {
+  -fx-background-color: rgb(68, 205, 68);
+  -fx-pref-width: 80px;
+  -fx-font-size: 1.3em;
+  -fx-background-radius: 10px;
+  -fx-translate-x: 70px;
+  -fx-translate-y: 26px;
+  -fx-text-fill: #ffffff;
+  -fx-font-family: Arial;
+  -fx-font-weight: bold;
+  -fx-cursor: hand;
+}
+
+.adminPanel .addUserButton:hover {
+  -fx-background-radius: 15px;
+  -fx-background-color: rgb(107, 207, 107);
+}
+
+.adminPanel .deleteMenu {
+  -fx-background-color: #ffffff;
+  -fx-translate-y: -650px;
+  /* -fx-translate-x: 465px; */
+  -fx-translate-x: -220px;
+  -fx-pref-width: 220px;
+  -fx-pref-height: 160px;
+  -fx-background-radius: 5px;
+  -fx-border-radius: 5px;
+  -fx-border-color:#c4b8b8;
+
+}
+
+.adminPanel .deleteUserHeader {
+  -fx-padding: 5px 0 5px 5px;
+  -fx-pref-width: 220px;
+  -fx-background-radius: 5px 5px 0 0;
+  -fx-background-color: rgb(144, 42, 42);
+}
+
+.adminPanel .deleteUserText {
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.5em;
+}
+
+.adminPanel .deleteUserButton {
+  -fx-background-color: rgb(144, 42, 42);
+  -fx-pref-width: 80px;
+  -fx-translate-x: 70px;
+  -fx-translate-y: 30px;
+  -fx-pref-height: 35px;
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.3em;
+  -fx-font-family: Arial;
+  -fx-font-weight: bold;
+  -fx-background-radius: 10px;
+  -fx-cursor: hand;
+}
+
+.adminPanel .notify {
+  -fx-font-family: Arial;
+  /* -fx-translate-x: 50px; */
+  -fx-translate-y: 3px;
+  -fx-pref-width: 110px;
+  -fx-min-height: 15px;
+  -fx-pref-height: 15px;
+  -fx-max-height: 50px;
+  -fx-alignment: center;
+  -fx-background-radius: 5px;
+  -fx-font-size: 0.8em;
+  -fx-padding: 2.5px;
+  -fx-font-weight: bold;
+  -fx-background-color: rgb(241, 234, 234);
+}
+
+.adminPanel .userList {
+  -fx-pref-width: 400px;
+  -fx-min-width: 400px;
+  -fx-max-width: 400px;
+  -fx-pref-height: 500px;
+  -fx-max-height: 500px;
+  -fx-min-height: 500px;
+  -fx-background: transparent;
+  -fx-border-style: solid;
+  -fx-border-radius: 10px;
+  -fx-border-color: #c4b8b8;
+  -fx-translate-x: 30px;
+  -fx-translate-y: -175px;
+  -fx-padding: -1px;
+}
+
+.adminPanel .userListHeader {
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-border-color: #c4b8b8;
+  -fx-background-color: #f5112f;
+  -fx-background-radius: 10px 10px 0 0;
+  -fx-text-fill: #ffffff;
+  -fx-font-family: Arial;
+  -fx-font-weight: bold;
+  -fx-pref-width: 400px;
+  -fx-pref-height: 60px;
+  -fx-min-height: 50px;
+  -fx-max-height: 50px;
+  -fx-padding: 10px;
+  -fx-font-size: 1.7em;
+}
+
+.adminPanel .infoHeaderIcon {
+  -fx-translate-x: 225px;
+  -fx-translate-y: 7px;
+}
+
+.adminPanel .modifyHeaderIcon {
+  -fx-translate-x: 216px;
+  -fx-translate-y: 4px;
+}
+
+.adminPanel .failedNotify {
+  -fx-pref-height: 125px;
+  -fx-border-style: solid;
+  -fx-border-color: #c4b8b8;
+  -fx-border-radius: 5px;
+  -fx-pref-width: 250px;
+  -fx-padding: 10px;
+  -fx-translate-x: 73px;
+  -fx-translate-y: 155.5px;
+  -fx-alignment: center;
+  -fx-text-fill: #c4b8b8;
+}
+
+.adminPanel .failedLabel {
+  -fx-text-fill: #c4b8b8;
+  -fx-border-style: solid hidden hidden hidden;
+  -fx-font-size: 1.4em;
+  -fx-border-radius: 5px 0;
+  -fx-border-color: #c4b8b8;
+  -fx-border-width: 1.5px;
+  -fx-translate-x: -10px;
+  -fx-pref-width: 180px;
+}
+
+.adminPanel .failedLabelBody {
+  -fx-text-fill: #c4b8b8;
+  -fx-font-size: 1.1em;
+  -fx-pref-width: 180px;
+  -fx-border-radius: 5px 0;
+  -fx-border-width: 1.5px;
+  -fx-border-color: #c4b8b8;
+  -fx-translate-x: 12px;
+  -fx-border-style: hidden hidden solid hidden;
+}
+
+
+.adminPanel .userField {
+  -fx-padding: 10px;
+  -fx-pref-width: 400px;
+  -fx-border-color: #c4b8b8;
+  -fx-font-size: 1.5em;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-cursor: hand;
+}
+
+.adminPanel .selectedUser {
+  -fx-background-color: #ede3e3;
+}
+
+.adminPanel .userField:hover {
+  -fx-background-color: #ede3e3;
+}
+
+.adminPanel .userListHeaderIcon {
+  -fx-translate-y: -11.245px;
+  -fx-translate-x: 160px;
+}
+
+.adminPanel .userInfo {
+  -fx-border-style: solid;
+  -fx-border-radius: 10px;
+  -fx-border-color: #c4b8b8;
+  -fx-min-width: 425px;
+  -fx-max-width: 425px;
+  -fx-pref-height: 190px;
+  -fx-max-height: 180px;
+  -fx-min-height: 180px;
+  -fx-translate-x: 460px;
+  -fx-translate-y: -675px;
+}
+
+.adminPanel .modifyUser {
+  -fx-border-color:#c4b8b8;
+  -fx-border-radius:10px;
+  -fx-min-width: 425px;
+  -fx-max-width: 425px;
+  -fx-pref-height: 280px;
+  -fx-max-height: 280px;
+  -fx-min-height: 280px;
+  -fx-translate-x: 35px;
+  -fx-translate-y: -455px;
+
+}
+
+.adminPanel .modifyHeader {
+  -fx-background-color: #f5112f;
+  -fx-pref-height: 50px;
+  -fx-background-radius: 10px 10px 0 0;
+}
+
+.adminPanel .modifyText {
+  -fx-translate-y: 10px;
+  -fx-translate-x: 10px;
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.8em;
+}
+
+.adminPanel .userModifyRow {
+  -fx-pref-height: 40px;
+  -fx-min-height: 40px;
+  -fx-max-height: 40px;
+  -fx-pref-width: 425px;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-border-color:#c4b8b8;
+}
+
+.adminPanel .noUserModify {
+  -fx-border-style: solid;
+  -fx-pref-width: 200px;
+  -fx-min-width: 200px;
+  -fx-max-width: 200px;
+  -fx-pref-height: 90px;
+  -fx-min-height: 90px;
+  -fx-max-height: 90px;
+  -fx-font-size: 1.3em;
+  -fx-alignment: center;
+  -fx-translate-x: 112.5px;
+  -fx-translate-y: 70px;
+  -fx-border-style: solid;
+  -fx-border-radius: 10px;
+  -fx-border-color: #c4b8b8;
+}
+
+.adminPanel .noUserInfo {
+  -fx-border-style: solid;
+  -fx-pref-width: 200px;
+  -fx-min-width: 200px;
+  -fx-max-width: 200px;
+  -fx-pref-height: 90px;
+  -fx-min-height: 90px;
+  -fx-max-height: 90px;
+  -fx-font-size: 1.3em;
+  -fx-alignment: center;
+  -fx-translate-x: 112.5px;
+  -fx-translate-y: 20px;
+  -fx-border-style: solid;
+  -fx-border-radius: 10px;
+  -fx-border-color: #c4b8b8;
+}
+
+.adminPanel .userChangeField {
+  -fx-pref-width: 150px;
+  -fx-min-width: 150px;
+  -fx-max-width: 150px;
+  -fx-pref-height: 30px;
+  -fx-max-height: 30px;
+  -fx-min-height: 30px;
+  -fx-background: transparent;
+  -fx-border-style: solid;
+  -fx-translate-x: 50px;
+  -fx-translate-y: 3.5px;
+  -fx-font-size: 1.4em;
+  -fx-border-color: #c4b8b8;
+  -fx-border-radius: 15px;
+  -fx-border-width: 1.5px;
+  -fx-background-color: rgb(242, 236, 236);
+  -fx-background-radius: 15px;
+}
+
+.adminPanel .modifyFieldLabel {
+  -fx-translate-y: 6px;
+  -fx-translate-x: 25px;
+  -fx-font-size: 1.5em;
+  -fx-pref-width: 160px;
+}
+
+.adminPanel .userInfoField {
+  -fx-font-family: Arial;
+  -fx-translate-x: 50px;
+  -fx-translate-y: 9px;
+  -fx-font-size: 1.4em;
+  -fx-pref-width: 200px;
+  -fx-min-width: 130px;
+  -fx-maxs-width: 130px;
+  -fx-font-style: italic;
+}
+
+.adminPanel .modifySubmitContainer {
+  -fx-pref-width: 425px;
+  -fx-min-width: 425px;
+  -fx-max-width: 425px;
+  -fx-alignment: center;
+  -fx-min-height: 70px;
+  -fx-pref-height: 70px;
+  -fx-max-height: 70px;
+}
+
+.adminPanel .modifyNotify {
+  -fx-translate-x: 150px;
+  -fx-translate-y: 12px;
+}
+
+.adminPanel .submitButton {
+  -fx-background-color: #f5112f;
+  -fx-text-fill: #ffffff;
+  -fx-cursor: hand;
+  -fx-padding: 10px;
+  -fx-background-radius: 15px;
+  -fx-font-size: 1.3em;
+  -fx-translate-y: 18px;
+}
+
+.adminPanel .submitButton:hover {
+  -fx-background-color: #db1e38;
+  -fx-text-fill: #e7dddd;
+  -fx-background-radius: 20px;
+}
+
+.welcomeContainer .adminImg:hover {
+  -fx-background-color: black;
+}
+
+.newRecipe .ingredientButtons {
+   -fx-background-color: rgb(245, 27, 47);
+   -fx-font-family: Verdana;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 35px;
+   /*-fx-shape: "M 0 0 C -4 0 -4 6 0 6 L 9 6 M 9 0 C 13 0 13 6 9 6 L 9 6 L 0 0";*/
+}
+
+.newRecipe .ingredientButtons:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.newRecipe .saveButton {
+    -fx-background-color: #f5112f;
+    -fx-background-radius: 10px;
+    -fx-font-family: Verdana;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.newRecipe .saveButton:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.newRecipe .ingredientBox {
+   -fx-background-color: rgb(253, 135, 135);
+   -fx-background-radius: 35px;
+   -fx-font-weight: bold;
+}
+
+.newRecipe .ingredientField {
+    -fx-font-weight: bold;
+}
+
+.newRecipe .paneScroll .viewport {
+    -fx-background-color: #ffffff;
+}
+
+.newRecipe .panelScroll .scroll-bar .thumb {
+    -fx-background-radius: 50px;
+}
+
+.newRecipe .textArea {
+    -fx-font-family: Times New Roman;
+    -fx-font-size: 14px;
+
+}
+
+.newRecipe .Label {
+    -fx-font-weight: bold;
+}
+
+.newRecipe .tagScrollPane {
+    -fx-background: transparent;
+}
+
+.newRecipe .tagScrollPane .viewport {
+    -fx-background-color: #ffffff;
+}
+
+.login .loginButton {
+   -fx-background-color: rgb(245, 27, 47);
+   -fx-font-family: Tahoma;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 10px;
+}
+
+.login .loginButton:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.browse .searchButton {
+   -fx-background-color: rgb(245, 27, 47);
+   -fx-font-family: Tahoma;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 10px;
+}
+
+.browse .searchButton:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.faves .searchButton {
+   -fx-background-color: rgb(245, 27, 47);
+   -fx-font-family: Tahoma;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 10px;
+}
+
+.faves .searchButton:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.newRecipe .tagScrollPane .scroll-bar {
+    -fx-background-color: #ffffff;
+}
+
+.newRecipe .tagScrollPane .scroll-bar .thumb {
+    -fx-background-color: #f5112f;
+    -fx-background-radius: 100px;
+}
+
+.recipePage .searchButton {
+   -fx-background-color: rgb(245, 27, 47);
+   -fx-font-family: Tahoma;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 5px;
+}
+
+.recipePage .searchButton:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.recipePage .addButton {
+   -fx-background-color: rgb(245, 27, 47);
+   -fx-font-family: Tahoma;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 5px;
+}
+
+.recipePage .addButton:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.recipePage .deleteButton {
+   -fx-background-color: rgb(245, 27, 47);
+   -fx-font-family: Tahoma;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 5px;
+}
+
+.recipePage .deleteButton:hover {
+    -fx-background-color: rgb(200, 27, 47);
+}
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: gray;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+    -fx-font-size: 14px;
+}
+
+.combo-box .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-font-size: 14px;
+}
+
+.textArea {
+   -fx-font-size: 14px;
+}
+
+.choiceBoxShoppingList {
+    -fx-background-color: rgb(253, 135, 135);
+    -fx-background-radius: 35px;
+    -fx-font-weight: bold;
+}
+
+.recipePage .recipePageLabel {
+    -fx-font-size: 15px;
+    -fx-font-family: Verdana;
+    -fx-font-weight: bold;
+}
+
+.dailyDinner .buttonLabels {
+    -fx-font-family: Verdana;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.tagg {
+   -fx-background-color: #f5112f;
+   -fx-background-radius: 35px;
+}
+
+.taggLabel {
+    -fx-translate-x: 20px;
+    -fx-translate-y: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.login .dailySpecial {
+  /* -fx-border-style: solid;
+  -fx-border-color: #ffffff;
+  -fx-border-radius: 5px; */
+  -fx-min-width: 280px;
+  -fx-pref-width: 280px;
+  -fx-max-width: 280px;
+  -fx-pref-height: 300px;
+  -fx-translate-x: 36.5px;
+  -fx-translate-y: 36.5px;
+}
+
+.login .specialBodyType {
+  -fx-font-size: 1.4em;
+  -fx-pref-width: 100px;
+  -fx-padding: 0 0 0 10px;
+  -fx-translate-y: 7px;
+  -fx-border-style: solid;
+}
+
+.login .specialBodyLine {
+  -fx-border-style: solid;
+  -fx-border-color: #ffffff;
+  -fx-padding: 10px;
+  -fx-border-radius: 5px;
+  -fx-max-width: 250px;
+  -fx-alignment: center;
+  -fx-translate-x: 15px;
+}
+
+.login .specialTitleContainer {
+  -fx-border-style: solid;
+  -fx-border-radius: 5px 5px 0 0;
+  -fx-border-color: #ffffff;
+  -fx-padding: 10px 0 5px 10px;
+
+}
+
+.login .specialBodyContainer {
+  -fx-padding: 10px 0 10px 0px;
+  -fx-border-style: hidden solid solid solid;
+  -fx-border-color: #ffffff;
+
+}
+
+.login .specialTitle {
+  -fx-font-family: Arial;
+  -fx-font-size: 1.6em;
+  -fx-wrap-text: true;
+  -fx-font-weight: bold;
+}
+
+.login .specialBodyLabel {
+  -fx-font-size: 1.3em;
+  -fx-wrap-text: true;
+}
+
+.login .specialDescriptionContainer {
+  -fx-padding: 5px 5px 5px 5px;
+  -fx-border-style: hidden solid hidden solid;
+  -fx-border-color: #ffffff;
+  -fx-background-color: #ffffff;
+}
+
+.login .specialDescription {
+  -fx-font-size: 1.2em;
+  -fx-font-family: 'Times New Roman';
+  -fx-font-style: italic;
+  -fx-text-fill: #c5172f;
+  -fx-line-spacing: -2px;
+  /* -fx-font-weight: bold; */
+}
+
+.login .specialRatingContainer {
+  -fx-border-style: solid;
+  -fx-border-color: #ffffff;
+  -fx-border-radius: 0 0 5px 5px;
+  -fx-padding: 10px;
+  -fx-font-size: 1.5em;
+  -fx-alignment: center;
+  -fx-pref-height: 80px;
+}
+
+.login .specialRatingLabel {
+  -fx-padding: 0 10px 0 0px;
+}
+
+.login .ratingStars {
+  -fx-background-color: #ffffff;
+  -fx-min-height: 23px;
+  -fx-pref-height: 23px;
+  -fx-max-height: 23px;
+  -fx-alignment: center;
+  -fx-background-radius: 10px;
+}
+
+.recipePage .ingredientBox {
+   -fx-background-color: rgb(253, 135, 135);
+   -fx-background-radius: 35px;
+   -fx-font-weight: bold;
+}
+
+.browse .choice-box {
+  -fx-background-color: #ffffff; 
+  -fx-border-style: solid; 
+  -fx-border-radius: 3px; 
+  -fx-border-width: 1px;
+  -fx-border-color: #CBB7B7;
+  -fx-text-fill: #CBB7B7;
+}
+.browse .choice-box .label {
+  -fx-text-fill: #CBB7B7;
+}
+
+.browse .browse-scroll-pane {
+  -fx-min-height: 575px;
+  -fx-max-height: 575px;
+  -fx-min-width: 780px;
+  -fx-max-width: 750px;
+  -fx-translate-x: 130px;
+  -fx-translate-y: 10px;
+  -fx-background-radius: 10px;
+  -fx-background-color: #f4efef;
+  -fx-padding: 10px 0 0 0;
+}
+
+.browse .browse-scroll-pane .viewport {
+  -fx-background: transparent;
+  -fx-border-style: hidden;
+  -fx-border-width: 0px;
+}
+
+.browse .imgContainer {
+  -fx-border-style: hidden solid hidden hidden;
+  -fx-border-color: #f5112f;
+  -fx-border-width: 1.5px;
+}
+
+.browse .recipeCard {
+  -fx-background-color: #ffffff;
+  -fx-background-radius: 20px;
+  -fx-min-width: 730px;
+  -fx-max-width: 730px;
+  -fx-translate-x: 25px;
+  -fx-padding: -1.5px 0 0 -1.5px;
+  -fx-border-style: solid;
+  -fx-border-color: #f5112f;
+  -fx-border-width: 1.5px;
+  -fx-pref-height: 143px;
+  -fx-min-height: 143px;
+  -fx-border-radius: 0px 20px 20px 0;
+  -fx-overflow: hidden;
+}
+
+.browse .recipeImg {
+  /* -fx-translate-x: 10px;
+  -fx-translate-y: 10px; */
+}
+
+.browse .recipeTitle {
+  -fx-translate-x: 10px;
+  -fx-translate-y: 0px;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-border-color: #f5112f;
+  -fx-border-radius: 20px 0px;
+  -fx-border-width: 1.5px;
+  -fx-pref-width: 310px;
+  -fx-pref-height: 35px;
+  -fx-font-family: "Times New Roman";
+  -fx-font-style: italic;
+  -fx-font-weight: bold;
+  -fx-font-size: 1.5em;
+  -fx-wrap-text: true;
+  -fx-text-fill: #f5112f;
+  -fx-background-radius: 10px;
+  /* -fx-background-color: #f5112f; */
+  -fx-padding: 0px;
+}
+
+.browse .descScroll {
+  -fx-background-radius: 10px;
+  -fx-background-color: #f5112f;
+  -fx-padding: 7px;
+  -fx-max-width: 300px;
+  -fx-min-height: 80px;
+  -fx-translate-x: 10px;
+  -fx-translate-y: 14px;
+}
+
+.browse .recipeDesc {
+  -fx-wrap-text: true;
+  -fx-font-size: 1.1em;
+  /* -fx-translate-x: 10px;
+  -fx-translate-y: 14px; */
+  -fx-max-width: 300px;
+  -fx-max-height: 100px;
+  /* -fx-background-color: #f5112f; */
+  -fx-text-fill: #ffffff;
+  /* -fx-padding: 7px; */
+  /* -fx-background-radius: 10px; */
+  -fx-font-family: Arial;
+  /* -fx-font-weight: bold; */
+}
+
+.browse .recipeBody {
+  -fx-border-style: hidden solid hidden hidden;
+  -fx-border-width: 1.5px;
+  -fx-pref-width: 325px;
+  -fx-border-color: #f5112f;
+}
+
+.browse .ratingTimeContainer {
+  -fx-translate-x: 20px;
+  -fx-translate-y: 20px;
+}
+
+.browse .starContainer {
+  -fx-translate-x: 20px;
+  -fx-translate-y: 3px;
+}
+
+.browse .timeContainer {
+  -fx-translate-y: 0px;
+}
+
+.browse .infoTitle {
+  -fx-font-size: 1.5em;
+  -fx-text-fill: #f5112f;
+}
+
+.browse .timeContainer {
+  -fx-translate-y: 5px;
+}
+
+.browse .cookTime {
+  -fx-translate-y: 4px;
+  -fx-translate-x: 10px;
+  -fx-text-fill: rgb(190, 176, 176);
+  -fx-border-style: solid hidden solid hidden;
+  -fx-border-color: rgb(175, 161, 161);
+  -fx-border-radius: 5px 5px 5px 5px;
+  -fx-border-width: 0.8px;
+}
+
+.browse .submitButton {
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.6em;
+  -fx-pref-width: 190px;
+  -fx-translate-y: 15px;
+  -fx-translate-x: 15px;
+  -fx-background-radius: 10px;
+  -fx-border-radius: 10px;
+  -fx-border-style: solid;
+  -fx-border-width: 1.5px;
+  -fx-border-color: #f5112f;
+  -fx-background-color: #f5112f;
+  -fx-cursor: hand;
+
+
+}
+
+
+/* styling for favs */
+
+.faves .browse-scroll-pane {
+  -fx-min-height: 575px;
+  -fx-max-height: 575px;
+  -fx-min-width: 780px;
+  -fx-max-width: 750px;
+  -fx-translate-x: 150px;
+  -fx-translate-y: 10px;
+  -fx-background-radius: 10px;
+  -fx-background-color: #f4efef;
+  -fx-padding: 10px 0 0 0;
+}
+
+.faves .browse-scroll-pane .viewport {
+  -fx-background: transparent;
+  -fx-border-style: hidden;
+  -fx-border-width: 0px;
+}
+
+.faves .imgContainer {
+  -fx-border-style: hidden solid hidden hidden;
+  -fx-border-color: #f5112f;
+  -fx-border-width: 1.5px;
+}
+
+.faves .recipeCard {
+  -fx-background-color: #ffffff;
+  -fx-background-radius: 20px;
+  -fx-min-width: 730px;
+  -fx-max-width: 730px;
+  -fx-translate-x: 25px;
+  -fx-padding: -1.5px 0 0 -1.5px;
+  -fx-border-style: solid;
+  -fx-border-color: #f5112f;
+  -fx-border-width: 1.5px;
+  -fx-pref-height: 143px;
+  -fx-min-height: 143px;
+  -fx-border-radius: 0px 20px 20px 0;
+  -fx-overflow: hidden;
+}
+
+.faves .recipeImg {
+  /* -fx-translate-x: 10px;
+  -fx-translate-y: 10px; */
+}
+
+.faves .recipeTitle {
+  -fx-translate-x: 10px;
+  -fx-translate-y: 0px;
+  -fx-border-style: hidden hidden solid hidden;
+  -fx-border-color: #f5112f;
+  -fx-border-radius: 20px 0px;
+  -fx-border-width: 1.5px;
+  -fx-pref-width: 310px;
+  -fx-pref-height: 35px;
+  -fx-font-family: "Times New Roman";
+  -fx-font-style: italic;
+  -fx-font-weight: bold;
+  -fx-font-size: 1.5em;
+  -fx-wrap-text: true;
+  -fx-text-fill: #f5112f;
+  -fx-background-radius: 10px;
+  /* -fx-background-color: #f5112f; */
+  -fx-padding: 0px;
+}
+
+.faves .descScroll {
+  -fx-background-radius: 10px;
+  -fx-background-color: #f5112f;
+  -fx-padding: 7px;
+  -fx-max-width: 300px;
+  -fx-min-height: 80px;
+  -fx-translate-x: 10px;
+  -fx-translate-y: 14px;
+}
+
+.faves .recipeDesc {
+  -fx-wrap-text: true;
+  -fx-font-size: 1.1em;
+  /* -fx-translate-x: 10px;
+  -fx-translate-y: 14px; */
+  -fx-max-width: 300px;
+  -fx-max-height: 100px;
+  /* -fx-background-color: #f5112f; */
+  -fx-text-fill: #ffffff;
+  /* -fx-padding: 7px; */
+  /* -fx-background-radius: 10px; */
+  -fx-font-family: Arial;
+  /* -fx-font-weight: bold; */
+}
+
+.faves .recipeBody {
+  -fx-border-style: hidden solid hidden hidden;
+  -fx-border-width: 1.5px;
+  -fx-pref-width: 325px;
+  -fx-border-color: #f5112f;
+}
+
+.faves .ratingTimeContainer {
+  -fx-translate-x: 20px;
+  -fx-translate-y: 20px;
+}
+
+.faves .starContainer {
+  -fx-translate-x: 20px;
+  -fx-translate-y: 3px;
+}
+
+.faves .timeContainer {
+  -fx-translate-y: 0px;
+}
+
+.faves .infoTitle {
+  -fx-font-size: 1.5em;
+  -fx-text-fill: #f5112f;
+}
+
+.faves .timeContainer {
+  -fx-translate-y: 5px;
+}
+
+.faves .cookTime {
+  -fx-translate-y: 4px;
+  -fx-translate-x: 10px;
+  -fx-text-fill: rgb(190, 176, 176);
+  -fx-border-style: solid hidden solid hidden;
+  -fx-border-color: rgb(175, 161, 161);
+  -fx-border-radius: 5px 5px 5px 5px;
+  -fx-border-width: 0.8px;
+}
+
+.faves .submitButton {
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 1.6em;
+  -fx-pref-width: 190px;
+  -fx-translate-y: 15px;
+  -fx-translate-x: 15px;
+  -fx-background-radius: 10px;
+  -fx-border-radius: 10px;
+  -fx-border-style: solid;
+  -fx-border-width: 1.5px;
+  -fx-border-color: #f5112f;
+  -fx-background-color: #f5112f;
+  -fx-cursor: hand;
+
+
+}
+
+
+
+
+
+

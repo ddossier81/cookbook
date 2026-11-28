@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane styleClass="adminPanel" prefHeight="720.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cookbook.AdminController" stylesheets="@/css/style.css">
+  <children>
+    <BorderPane>
+      <top>
+        <HBox styleClass="header">
+          <VBox>
+            <Label styleClass="headerText" text="Cookbook"/>
+            <Label styleClass="headerSubtext" text="Admin Panel"/>
+          </VBox>
+          <VBox styleClass="headerImg">
+            <ImageView fitHeight="120.0" fitWidth="120.0">
+              <image>
+                <Image url="@/images/admin.png" />
+              </image>
+            </ImageView>
+          </VBox>
+        </HBox>
+      </top>
+      <center>
+        <VBox styleClass="main">
+          <VBox styleClass="addDeleteContainer">
+            <Button style="-fx-translate-y: 50px;" styleClass="addUser" onAction="#addUserMenu" text="Add User"/>
+            <Button style="-fx-translate-y: 70px;" styleClass="deleteUser" onAction="#deleteUserMenu" text="Delete User"/>
+          </VBox>
+          <VBox fx:id="userList" styleClass="userList">
+            <VBox>
+              <HBox styleClass="userListHeader">
+                <Label style="-fx-translate-y: 0px; -fx-text-fill: #ffffff" text="List of all users"/>
+                <ImageView styleClass="userListHeaderIcon" fitHeight="50.0" fitWidth="50.0">
+                  <image>
+                    <Image url="@/images/user.png" />
+                  </image>
+                </ImageView>
+              </HBox>
+              <ScrollPane style="-fx-min-height: 410px;" hbarPolicy="NEVER">
+                <VBox style="-fx-min-height: 400px;" fx:id="userFieldContainer">
+                  <!-- <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/>
+                  <Label styleClass="userField" text="Jane Peterson"/> -->
+                  <!-- <VBox styleClass="failedNotify">
+                    <Label text="Failed to select users :(" styleClass="failedLabel"/>
+                    <Label styleClass="failedLabelBody" text="Check console for details."/>
+                  </VBox> -->
+                </VBox>
+              </ScrollPane>
+            </VBox>
+          </VBox>
+          <HBox fx:id="menuContainer" styleClass="menuContainer">
+            <VBox styleClass="userInfo" fx:id="userInfo">
+              <HBox styleClass="modifyHeader">
+                <Label  fx:id="modifyUsername" styleClass="modifyText" text="Current user info"/>
+                <ImageView styleClass="infoHeaderIcon" fitHeight="35.0" fitWidth="25.0">
+                  <image>
+                    <Image url="@/images/info.png" />
+                  </image>
+                </ImageView>
+              </HBox>
+              <VBox fx:id="infoContent">
+                <!-- <HBox styleClass="userModifyRow">
+                  <Label styleClass="modifyFieldLabel" text="Current first name:"/>
+                  <Label styleClass="userInfoField" text="First Name"/>
+                </HBox>
+                <HBox styleClass="userModifyRow">
+                  <Label styleClass="modifyFieldLabel" text="Current last name:"/>
+                  <Label styleClass="userInfoField" text="Last Name"/>
+                </HBox> -->
+                <VBox styleClass="noUserInfo">
+                  <Label style="-fx-text-fill: #b1a6a6;;-fx-translate-x: 12px;" wrapText="true" text="User info fields will be displayed here once you select a user."/>
+                </VBox>
+              </VBox>
+            </VBox>
+            <VBox fx:id="modifyUser" styleClass="modifyUser">
+              <HBox styleClass="modifyHeader">
+                <Label  fx:id="modifyUsername" styleClass="modifyText" text="Modify user info"/>
+                <ImageView styleClass="modifyHeaderIcon" fitHeight="45.0" fitWidth="40.0">
+                  <image>
+                    <Image url="@/images/modify.png" />
+                  </image>
+                </ImageView>
+              </HBox>
+              <VBox fx:id="modifyContent">
+                <!-- <HBox styleClass="userModifyRow">
+                  <Label text="New username:" 
+                  styleClass="modifyFieldLabel"/>
+                  <TextField promptText="Username..." styleClass="userChangeField" />
+                </HBox> -->
+                <!-- <HBox styleClass="userModifyRow">
+                  <Label text="New password:" 
+                  styleClass="modifyFieldLabel"/>
+                  <TextField promptText="Password..." styleClass="userChangeField" />
+                </HBox>
+                <HBox styleClass="userModifyRow">
+                  <Label text="New first name:" 
+                  styleClass="modifyFieldLabel"/>
+                  <TextField promptText="First name..." styleClass="userChangeField" />
+                </HBox>
+                <HBox styleClass="userModifyRow">
+                  <Label text="New last name:" 
+                  styleClass="modifyFieldLabel"/>
+                  <TextField promptText="Last name..." styleClass="userChangeField" />
+                </HBox>
+                <VBox styleClass="modifySubmitContainer">
+                  <Button styleClass="submitButton" text="Submit your changes"/>
+                </VBox> -->
+                <VBox styleClass="noUserModify">
+                  <Label style="-fx-text-fill: #b1a6a6;;-fx-translate-x: 5px;" wrapText="true" text="Fields for modifying the user will be displayed here once you select a user."/>
+                </VBox>
+                <!-- <Label styleClass="modifyNotify" text="Successfully modified!"/> -->
+              </VBox>
+            </VBox>
+          </HBox>
+        </VBox>
+      </center>
+      <bottom>
+        <VBox styleClass="footer">
+          <Button onAction="#home" text="Back to the Welcome Page" styleClass="backButton"/>
+        </VBox>
+      </bottom>
+    </BorderPane>
+    <AnchorPane styleClass="textFieldContent" fx:id="textFieldContent">
+      <VBox fx:id="addMenu" styleClass="addMenu">
+        <HBox styleClass="addUserHeader">
+          <Label styleClass="addUserText" text="Add a new user"/>
+          <Button onAction="#onAddClose" fx:id="closeMenu" mnemonicParsing="false" styleClass="closeMenu">
+          <graphic>
+              <ImageView fitHeight="15.0" fitWidth="15.0" styleClass="closeMenuIcon">
+                <image>
+                    <Image url="@/images/close.png" />
+                </image>
+              </ImageView>
+          </graphic>
+          </Button>
+        </HBox>
+        <HBox styleClass="addFieldContainer">
+          <Label styleClass="fieldLabel" text="First Name:"/>
+          <TextField fx:id="addFname" styleClass="fieldText" promptText="First name..." />
+        </HBox>
+        <HBox styleClass="addFieldContainer">
+          <Label styleClass="fieldLabel" text="Last Name:"/>
+          <TextField fx:id="addLname" styleClass="fieldText" promptText="Last name..." />
+        </HBox>
+        <HBox styleClass="addFieldContainer">
+          <Label styleClass="fieldLabel" text="Username:"/>
+          <TextField fx:id="addUname" styleClass="fieldText" promptText="Username..." />
+        </HBox>
+        <HBox styleClass="addFieldContainer">
+          <Label styleClass="fieldLabel" text="password:"/>
+          <TextField fx:id="addPname" styleClass="fieldText" promptText="Password..." />
+        </HBox>
+        <VBox styleClass="notifyContainer">
+          <!-- <Label styleClass="notify" text="Succesfully added!"/> -->
+        </VBox>
+        <Button onAction="#add" fx:id="addUserButton" styleClass="addUserButton" text="Add"/>
+      </VBox>
+      <VBox fx:id="deleteMenu" styleClass="deleteMenu">
+        <HBox styleClass="deleteUserHeader">
+          <Label styleClass="deleteUserText" text="Delete a user"/>
+          <Button onAction="#onDeleteClose" fx:id="closeMenu" mnemonicParsing="false" styleClass="closeMenu">
+          <graphic>
+              <ImageView fitHeight="15.0" fitWidth="15.0" styleClass="closeMenuIcon">
+                <image>
+                    <Image url="@/images/close.png" />
+                </image>
+              </ImageView>
+          </graphic>
+          </Button>
+        </HBox>
+        <HBox styleClass="addFieldContainer">
+          <Label styleClass="fieldLabel" text="Username:"/>
+          <TextField fx:id="deleteUname" styleClass="fieldText" promptText="First name..." />
+        </HBox>
+        <VBox styleClass="notifyContainer">
+          <!-- <Label style="-fx-pref-width: 80px" styleClass="notify" text="User deleted!"/> -->
+        </VBox>
+        <Button onAction="#delete" fx:id="deleteUserButton" styleClass="deleteUserButton" text="Delete"/>
+      </VBox>
+    </AnchorPane>
+  </children>
+</AnchorPane>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@/css/style.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cookbook.NewMessageController">
+   <children>
+      <BorderPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: #ffffff;">
+         <center>
+            <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+               <children>
+                  <ComboBox fx:id="comboBox" editable="true" onKeyReleased="#handler" prefHeight="25.0" prefWidth="1019.0" promptText="Send to:" styleClass="combo-box">
+                     <VBox.margin>
+                        <Insets left="35.0" top="200.0" />
+                     </VBox.margin>
+                     <padding>
+                        <Insets bottom="15.0" />
+                     </padding>
+                  </ComboBox>
+                  <TextArea fx:id="messageTextArea" prefHeight="194.0" prefWidth="400.0" promptText="Add your message:" styleClass="textArea">
+                     <VBox.margin>
+                        <Insets left="35.0" right="35.0" top="30.0" />
+                     </VBox.margin>
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </TextArea>
+                  <Button fx:id="sendButton" mnemonicParsing="false" onAction="#sendButtonClicked" prefHeight="34.0" prefWidth="85.0" style="-fx-background-color: #f5112f;" text="Send" textFill="WHITE">
+                     <VBox.margin>
+                        <Insets left="970.0" top="20.0" />
+                     </VBox.margin>
+                     <font>
+                        <Font name="Tahoma Bold" size="16.0" />
+                     </font>
+                  </Button>
+                  <Label fx:id="errorLabel" textFill="RED">
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                     <VBox.margin>
+                        <Insets left="977.0" top="20.0" />
+                     </VBox.margin>
+                     <font>
+                        <Font name="Verdana Bold" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+         </center>
+         <left>
+            <VBox prefHeight="720.0" prefWidth="190.0" style="-fx-background-color: #f5112f;" BorderPane.alignment="CENTER">
+               <children>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <Button fx:id="backButton" mnemonicParsing="false" onAction="#back" style="-fx-background-color: #f5112f;">
+                           <graphic>
+                              <ImageView>
+                                 <image>
+                                    <Image url="@/images/BackButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                           <HBox.margin>
+                              <Insets top="20.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Label text="SHARE" textFill="WHITE">
+                           <font>
+                              <Font name="Tahoma Bold" size="30.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets top="30.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </left>
+      </BorderPane>
+   </children>
+</AnchorPane>

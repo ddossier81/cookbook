@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Polygon?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="welcomeContainer" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: #ffffff;" styleClass="welcomeContainer" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cookbook.WelcomePageController">
+   <children>
+      <Polygon fill="#f5112f" layoutX="126.0" layoutY="649.0" points="-170.99998474121094, 129.66668701171875, -49.33332824707031, 71.0, -126.00001525878906, -5.6666259765625" stroke="WHITE" strokeType="INSIDE" />
+      <Polygon fill="#f5112f" layoutX="194.0" layoutY="58.0" points="-209.66665649414062, -63.99999237060547, -122.99999237060547, -63.999996185302734, -194.99998474121094, 15.999992370605469" stroke="WHITE" strokeType="INSIDE" />
+      <Polygon fill="#f5112f" layoutX="1138.0" layoutY="24.0" points="327.0, -180.66664123535156, 142.0, 49.99999237060547, 56.0, -23.999998092651367" stroke="WHITE" strokeType="INSIDE" />
+      <Polygon fill="#f5112f" layoutX="1149.0" layoutY="601.0" points="53.0, 119.0, 264.6666259765625, 216.33331298828125, 131.0, 45.66668701171875" stroke="WHITE" strokeType="INSIDE" />
+      <AnchorPane layoutX="244.0" layoutY="411.0" prefHeight="242.0" prefWidth="259.0">
+         <children>
+            <Button layoutX="68.0" mnemonicParsing="false" onAction="#dinner" prefHeight="231.0" prefWidth="191.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="180.0" fitWidth="194.0">
+                     <image>
+                        <Image url="@/images/mealPlan.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Label layoutX="119.0" layoutY="221.0" text="Weekly dinners">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="396.0" layoutY="15.0" prefHeight="201.0" prefWidth="247.0">
+         <children>
+            <Button layoutX="64.0" layoutY="26.0" mnemonicParsing="false" onAction="#add" prefHeight="171.0" prefWidth="185.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="163.0" fitWidth="187.0">
+                     <image>
+                        <Image url="@/images/newRecipe.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Label layoutX="98.0" layoutY="6.0" text="Create a new recipe">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <Label fx:id="usernameTab" alignment="CENTER" layoutX="504.0" layoutY="319.0" prefHeight="34.0" prefWidth="376.0">
+         <font>
+            <Font name="Verdana Bold" size="40.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="551.0" layoutY="426.0" prefHeight="273.0" prefWidth="256.0">
+         <children>
+            <Button layoutX="11.0" mnemonicParsing="false" onAction="#help" prefHeight="280.0" prefWidth="225.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="214.0" fitWidth="218.0">
+                     <image>
+                        <Image url="@/images/HelpButton2.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Label layoutX="88.0" layoutY="244.0" text="Information">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+               <padding>
+                  <Insets right="30.0" />
+               </padding>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="24.0" layoutY="39.0" prefHeight="122.0" prefWidth="155.0">
+         <children>
+            <Button fx:id="LogOutButton" layoutX="18.0" layoutY="14.0" mnemonicParsing="false" onAction="#logout" prefHeight="97.0" prefWidth="105.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="80.0" fitWidth="78.0">
+                     <image>
+                        <Image url="@/images/LogoutButton.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Label layoutX="45.0" layoutY="104.0" text="Log out">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="711.0" layoutY="12.0" prefHeight="200.0" prefWidth="191.0">
+         <children>
+            <Button fx:id="shopping" layoutX="-18.0" layoutY="18.0" mnemonicParsing="false" onAction="#shopping" prefHeight="193.0" prefWidth="185.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="166.0" fitWidth="173.0">
+                     <image>
+                        <Image url="@/images/ShoppingCart.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Label layoutX="45.0" layoutY="11.0" text="Shopping">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="902.0" layoutY="185.0" prefHeight="224.0" prefWidth="249.0">
+         <children>
+            <Button layoutX="24.0" layoutY="-7.0" mnemonicParsing="false" onAction="#favs" prefHeight="231.0" prefWidth="173.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="192.0" fitWidth="203.0">
+                     <image>
+                        <Image url="@/images/favourites.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Label layoutX="72.0" layoutY="6.0" prefHeight="15.0" prefWidth="123.0" text="Favourite recipes">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="843.0" layoutY="360.0" prefHeight="290.0" prefWidth="219.0">
+         <children>
+            <Button layoutX="1.0" layoutY="69.0" mnemonicParsing="false" onAction="#browse" prefHeight="204.0" prefWidth="218.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="185.0" fitWidth="185.0">
+                     <image>
+                        <Image url="@/images/browse.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Label layoutX="54.0" layoutY="261.0" text="Browse all recipes">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+               <padding>
+                  <Insets top="10.0" />
+               </padding>
+            </Label>
+         </children>
+      </AnchorPane>
+      <Button fx:id="LogOutButton1" layoutX="1055.0" layoutY="450.0" mnemonicParsing="false" onAction="#logout" prefHeight="193.0" prefWidth="173.0" style="-fx-background-color: #ffffff;" />
+      <StackPane fx:id="sp1" layoutX="210.0" layoutY="190.0" prefHeight="150.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="messagesButton" mnemonicParsing="false" onAction="#message" prefHeight="217.0" prefWidth="207.0" style="-fx-background-color: #ffffff;">
+               <graphic>
+                  <ImageView fitHeight="204.0" fitWidth="203.0">
+                     <image>
+                        <Image url="@/images/MessageButton3.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Label text="Messages">
+               <font>
+                  <Font name="Verdana Bold" size="12.0" />
+               </font>
+               <StackPane.margin>
+                  <Insets bottom="200.0" />
+               </StackPane.margin>
+            </Label>
+         </children>
+      </StackPane>
+   </children>
+</AnchorPane>

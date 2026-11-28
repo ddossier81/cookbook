@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: #ffffff;" styleClass="login" stylesheets="@/css/style.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cookbook.LoginController">
+   <children>
+      <AnchorPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: #ffffff; -fx-border-color: transparent">
+        <children>
+
+          <Label fx:id="notificationWrapper" 
+          style="-fx-padding: 6px 6px 6px 6px; 
+                 -fx-background-color: #f5112f; 
+                 -fx-border-color: #ffffff; 
+                 -fx-border-width: 2px; 
+                 -fx-border-radius: 5px; 
+                 -fx-text-fill: #ffffff; 
+                 -fx-font-family: Arial; 
+                 -fx-font-size: 1.15em; 
+                 -fx-background-radius: 7px" visible="false" AnchorPane.rightAnchor="340" AnchorPane.topAnchor="447"/>
+          <!--Unexpected error. Try again later.-->
+          <!-- Incorrect username or password.  -->
+        </children>
+      </AnchorPane>
+      <BorderPane layoutX="-2.0" prefHeight="720.0" prefWidth="1280.0" style="-fx-background: transparent;">
+         <left>
+            <VBox prefHeight="720.0" prefWidth="353.0" style="-fx-background-color: #f5112f;" BorderPane.alignment="CENTER">
+              <VBox styleClass="dailySpecial">
+                <VBox styleClass="specialTitleContainer">
+                  <Label text="Today's Special Recipe:" styleClass="specialTitle"/>
+                </VBox>
+                <VBox styleClass="specialBodyContainer">
+                  <HBox styleClass="specialBodyLine">
+                    <Label fx:id="specialTitle" styleClass="specialBodyLabel" text="Smoky tomato, chipotle &amp; charred corn soup"/>
+                  </HBox>
+                </VBox>
+                <VBox styleClass="specialDescriptionContainer">
+                  <Label fx:id="specialDesc" styleClass="specialDescription" wrapText="true" text="&quot;Dig out the chipotle paste and make this punchy smoky tomato, chipotle and charred sweetcorn soup. An easy midweek meal, you can freeze any leftovers.&quot;"/>
+                </VBox>
+                <HBox styleClass="specialRatingContainer">
+                  <Label styleClass="specialRatingLabel" text="Rating:"/>
+                  <HBox fx:id="ratingStars" styleClass="ratingStars">
+                    <ImageView fitHeight="20.0" fitWidth="22.0" styleClass="star">
+                      <image>
+                          <Image url="@/images/RatingButton.png" />
+                      </image>
+                    </ImageView>
+                    <ImageView fitHeight="20.0" fitWidth="22.0" styleClass="star">
+                      <image>
+                          <Image url="@/images/RatingButton.png" />
+                      </image>
+                    </ImageView>
+                    <ImageView fitHeight="20.0" fitWidth="22.0" styleClass="star">
+                      <image>
+                          <Image url="@/images/RatingButton.png" />
+                      </image>
+                    </ImageView>
+                    <ImageView fitHeight="20.0" fitWidth="22.0" styleClass="star">
+                      <image>
+                          <Image url="@/images/RatingButton.png" />
+                      </image>
+                    </ImageView>
+                    <ImageView fitHeight="20.0" fitWidth="22.0" styleClass="star">
+                      <image>
+                          <Image url="@/images/RatingButton.png" />
+                      </image>
+                    </ImageView>
+                  </HBox>
+                </HBox>
+              </VBox>
+            </VBox>
+         </left>
+         <center>
+            <HBox prefHeight="720.0" prefWidth="733.0" BorderPane.alignment="CENTER">
+               <children>
+                  <VBox prefHeight="720.0" prefWidth="978.0">
+                     <children>
+                        <HBox prefHeight="316.0" prefWidth="927.0">
+                           <children>
+                              <ImageView fitHeight="200.0" fitWidth="198.0"
+                              style="-fx-translate-x: 364.5px;
+                                     -fx-translate-y: 60px;">
+                                 <image>
+                                    <Image url="@/images/Logo2.png" />
+                                 </image>
+                              </ImageView>
+                              <Label text="Welcome to the Cookbook login panel!"
+                                     style="-fx-text-fill: #f5112f;
+                                            -fx-background-color: #ffffff;
+                                            -fx-font-size: 1.8em;
+                                            -fx-padding: 5px 0px 5px 0px;
+                                            -fx-background-radius: 10px;
+                                            -fx-translate-y: 340px;
+                                            -fx-min-width: 370px;
+                                            -fx-pref-width: 370px;
+                                            -fx-max-width: 370px;
+                                            -fx-translate-x: 82px;
+                                            -fx-font-family: 'Times New Roman';
+                                            -fx-font-style: italic;
+                                            -fx-border-color: #f5112f;
+                                            -fx-letter-spacing: 15px;
+                                            -fx-border-width: 1.5px;
+                                            -fx-border-style: solid hidden solid hidden;
+                                            -fx-border-radius: 10px 0 10px 0;" />
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="159.0" prefWidth="927.0" />
+                        <VBox spacing="15" style="-fx-border-style: solid;
+                                     -fx-border-radius: 5px;
+                                     -fx-border-width: 1.5px;
+                                     -fx-border-color: #F4EAEA;
+                                     -fx-pref-height: 250px;
+                                     -fx-pref-width: 360px;
+                                     -fx-min-width: 360px;
+                                     -fx-max-width: 360px;
+                                     -fx-translate-x: 283.5px;
+                                     -fx-translate-y: -50px;
+                                     -fx-padding: 40px 0 0 0;">
+                          <VBox spacing="10" style="-fx-translate-y:40px;">
+                            <TextField fx:id="username" promptText="Username" 
+                            style="-fx-border-color: #f5f5f5; 
+                                    -fx-border-radius: 2;
+                                    -fx-pref-width: 231.75px;
+                                    -fx-min-width: 231.75px;
+                                    -fx-max-width: 231.75px;
+                                    -fx-translate-x: 64.125px;"/>
+                            <PasswordField fx:id="password" minHeight="0.0" minWidth="-Infinity" onKeyPressed="#enterPressed" prefHeight="28.0" prefWidth="200.0" promptText="Password" 
+                            style="-fx-border-color: #f5f5f5; 
+                                  -fx-border-radius: 2;
+                                  -fx-pref-width: 231.75px;
+                                  -fx-min-width: 231.75px;
+                                  -fx-max-width: 231.75px;
+                                  -fx-translate-x: 64.125px"/>
+                          </VBox>
+                          <Button fx:id="submitButton" mnemonicParsing="false" onAction="#logIn" prefHeight="37.0" prefWidth="89.0" styleClass="loginButton" text="Log in" textAlignment="CENTER" textFill="WHITE"
+                          style="-fx-cursor: hand;
+                                 -fx-translate-x: 135.5px;
+                                 -fx-translate-y: 54px;"/> 
+                        </VBox>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+         </center>
+      </BorderPane>
+   </children>
+</AnchorPane>

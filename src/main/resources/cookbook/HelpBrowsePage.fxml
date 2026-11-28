@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cookbook.HelpBrowseController">
+   <children>
+      <BorderPane layoutY="-1.0" prefHeight="720.0" prefWidth="1280.0">
+         <center>
+            <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+               <children>
+                  <HBox prefHeight="720.0" prefWidth="1280.0">
+                     <children>
+                        <VBox prefHeight="558.0" prefWidth="973.0">
+                           <HBox.margin>
+                              <Insets bottom="50.0" left="50.0" right="50.0" top="100.0" />
+                           </HBox.margin>
+                           <children>
+                              <Label text="On this page you can: " textFill="#6f6c6c">
+                                 <font>
+                                    <Font name="Tahoma Bold" size="20.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets top="50.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <Label prefHeight="33.0" prefWidth="185.0" text="- See all the recipes">
+                                 <VBox.margin>
+                                    <Insets left="100.0" top="40.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font name="Tahoma" size="16.0" />
+                                 </font>
+                              </Label>
+                              <Label prefHeight="33.0" prefWidth="413.0" text="- Search a specific recipe by a name, tags or ingredients">
+                                 <font>
+                                    <Font name="Tahoma" size="16.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets left="100.0" top="30.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <Label prefHeight="33.0" prefWidth="402.0" text="- Hover over the recipe name to see a short description">
+                                 <font>
+                                    <Font name="Tahoma" size="16.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets left="100.0" top="30.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <Label prefHeight="33.0" prefWidth="402.0" text="- Click on the recipe name to see all the details">
+                                 <font>
+                                    <Font name="Tahoma" size="16.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets left="100.0" top="30.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <Label prefHeight="33.0" prefWidth="540.0" text="- Click on the buttons on the navigation bar to see any of the other pages">
+                                 <font>
+                                    <Font name="Tahoma" size="16.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets left="100.0" top="30.0" />
+                                 </VBox.margin>
+                              </Label>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </center>
+         <left>
+            <VBox prefHeight="720.0" prefWidth="207.0" style="-fx-background-color: #f5112f;" BorderPane.alignment="CENTER">
+               <children>
+                  <HBox prefHeight="112.0" prefWidth="178.0">
+                     <children>
+                        <Button mnemonicParsing="false" style="-fx-background-color: #f5112f;" onAction="#back">
+                           <graphic>
+                              <ImageView fitHeight="40.0" fitWidth="40.0">
+                                 <image>
+                                    <Image url="@/images/BackButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                           <HBox.margin>
+                              <Insets top="45.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Label text="BROWSE" textFill="WHITE">
+                           <HBox.margin>
+                              <Insets left="5.0" top="50.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font name="Tahoma Bold" size="30.0" />
+                           </font>
+                        </Label>
+                     </children></HBox>
+                  <HBox prefHeight="78.0" prefWidth="178.0">
+                     <children>
+                        <Button fx:id="homeButton" mnemonicParsing="false" onAction="#home" style="-fx-background-color: #f5112f;">
+                           <graphic>
+                              <ImageView>
+                                 <image>
+                                    <Image url="@/images/HomeButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Label text="Home" textFill="WHITE">
+                           <font>
+                              <Font name="Tahoma Bold" size="14.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" top="30.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="78.0" prefWidth="178.0">
+                     <children>
+                        <Button fx:id="browseButton" mnemonicParsing="false" onAction="#browse" style="-fx-background-color: #f5112f;">
+                           <graphic>
+                              <ImageView>
+                                 <image>
+                                    <Image url="@/images/BrowseButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Label text="Browse recipes" textFill="WHITE">
+                           <font>
+                              <Font name="Tahoma Bold" size="14.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" top="30.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="78.0" prefWidth="178.0">
+                     <children>
+                        <Button fx:id="favesButton" mnemonicParsing="false" onAction="#faves" style="-fx-background-color: #f5112f;">
+                           <graphic>
+                              <ImageView>
+                                 <image>
+                                    <Image url="@/images/FavouritesButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Label text="Favourites" textFill="WHITE">
+                           <font>
+                              <Font name="Tahoma Bold" size="14.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" top="30.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="78.0" prefWidth="178.0">
+                     <children>
+                        <Button fx:id="addButton" mnemonicParsing="false" onAction="#add" style="-fx-background-color: #f5112f;">
+                           <graphic>
+                              <ImageView>
+                                 <image>
+                                    <Image url="@/images/AddButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Label text="Add a recipe" textFill="WHITE">
+                           <font>
+                              <Font name="Tahoma Bold" size="14.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" top="30.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="78.0" prefWidth="178.0">
+                     <children>
+                        <Button fx:id="dinnerButton" mnemonicParsing="false" onAction="#dinner" style="-fx-background-color: #f5112f;">
+                           <graphic>
+                              <ImageView>
+                                 <image>
+                                    <Image url="@/images/WeeklyMealsButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Label text="Weekly dinners" textFill="WHITE">
+                           <font>
+                              <Font name="Tahoma Bold" size="14.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" top="30.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="78.0" prefWidth="178.0">
+                     <children>
+                        <Button fx:id="messageButton" mnemonicParsing="false" onAction="#message" style="-fx-background-color: #f5112f;">
+                           <graphic>
+                              <ImageView fitHeight="66.0" fitWidth="66.0">
+                                 <image>
+                                    <Image url="@/images/MessageButton.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Label text="Messages" textFill="WHITE">
+                           <font>
+                              <Font name="Tahoma Bold" size="14.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" top="30.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </left>
+      </BorderPane>
+   </children>
+</AnchorPane>

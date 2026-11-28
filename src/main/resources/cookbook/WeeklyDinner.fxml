@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" styleClass="weeklyDinnerContainer" stylesheets="@/css/style.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cookbook.WeeklyDinnerController">
+  <children>
+    <BorderPane prefHeight="720.0" prefWidth="980.0" styleClass="weeklyChild">
+      <left>
+        <VBox prefHeight="714.0" prefWidth="230.0" style="-fx-background-color: #f5112f;" BorderPane.alignment="CENTER">
+            <children>
+              <HBox prefHeight="138.0" prefWidth="200.0">
+                  <children>
+                <Label prefHeight="138.0" prefWidth="218.0" style="-fx-translate-x: 13px;" text="WEEKLY DINNER" textFill="WHITE">
+                        <font>
+                          <Font name="System Bold" size="27.0" />
+                        </font>
+                    </Label>
+                  </children>
+              </HBox>
+              <HBox prefHeight="95.0" prefWidth="219.0">
+                  <children>
+                  <Button fx:id="homeButton" mnemonicParsing="false" onAction="#home" style="-fx-background-color: #f5112f;">
+                      <graphic>
+                        <ImageView>
+                            <image>
+                              <Image url="@/images/HomeButton.png" />
+                            </image>
+                        </ImageView>
+                      </graphic>
+                      <HBox.margin>
+                        <Insets left="8.0" right="8.0" />
+                      </HBox.margin>
+                  </Button>
+                    <Label text="Home" textFill="WHITE">
+                        <HBox.margin>
+                          <Insets top="30.0" />
+                        </HBox.margin>
+                        <font>
+                          <Font name="Tahoma Bold" size="14.0" />
+                        </font>
+                    </Label>
+                  </children>
+              </HBox>
+              <HBox prefHeight="100.0" prefWidth="200.0">
+                  <children>
+                    <Button fx:id="shoppingButton" mnemonicParsing="false" onAction="#shopping" prefHeight="78.0" prefWidth="98.0" style="-fx-background-color: #f5112f;">
+                        <graphic>
+                          <ImageView fitHeight="89.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                              <image>
+                                <Image url="@/images/ShoppingCart.png" />
+                              </image>
+                          </ImageView>
+                        </graphic>
+                        <HBox.margin>
+                          <Insets left="-5.0" />
+                        </HBox.margin>
+                    </Button>
+                    <Label text="Shopping list" textFill="WHITE">
+                        <font>
+                          <Font name="Tahoma Bold" size="14.0" />
+                        </font>
+                        <HBox.margin>
+                          <Insets top="35.0" />
+                        </HBox.margin>
+                    </Label>
+                  </children>
+              </HBox>
+              <HBox prefHeight="95.0" prefWidth="219.0">
+                  <children>
+                  <Button fx:id="favesButton" mnemonicParsing="false" onAction="#faves" style="-fx-background-color: #f5112f;">
+                      <graphic>
+                        <ImageView>
+                            <image>
+                              <Image url="@/images/FavouritesButton.png" />
+                            </image>
+                        </ImageView>
+                      </graphic>
+                      <HBox.margin>
+                        <Insets left="8.0" right="8.0" />
+                      </HBox.margin>
+                  </Button>
+                    <Label text="Favorites" textFill="WHITE">
+                        <HBox.margin>
+                          <Insets top="30.0" />
+                        </HBox.margin>
+                        <font>
+                          <Font name="Tahoma Bold" size="14.0" />
+                        </font>
+                    </Label>
+                  </children>
+              </HBox>
+              <HBox prefHeight="95.0" prefWidth="219.0">
+                  <children>
+                  <Button fx:id="addButton" mnemonicParsing="false" onAction="#add" style="-fx-background-color: #f5112f;">
+                      <graphic>
+                        <ImageView>
+                            <image>
+                              <Image url="@/images/AddButton.png" />
+                            </image>
+                        </ImageView>
+                      </graphic>
+                      <HBox.margin>
+                        <Insets left="8.0" right="8.0" />
+                      </HBox.margin>
+                  </Button>
+                    <Label text="Add a new recipe" textFill="WHITE">
+                        <HBox.margin>
+                          <Insets top="30.0" />
+                        </HBox.margin>
+                        <font>
+                          <Font name="Tahoma Bold" size="14.0" />
+                        </font>
+                    </Label>
+                  </children>
+              </HBox>
+              <HBox prefHeight="90.0" prefWidth="219.0">
+                  <children>
+                  <Button fx:id="browseButton" mnemonicParsing="false" onAction="#browse" style="-fx-background-color: #f5112f;">
+                      <graphic>
+                        <ImageView>
+                            <image>
+                              <Image url="@/images/BrowseButton.png" />
+                            </image>
+                        </ImageView>
+                      </graphic>
+                      <HBox.margin>
+                        <Insets left="8.0" right="8.0" />
+                      </HBox.margin>
+                  </Button>
+                    <Label text="Browse" textFill="WHITE">
+                        <HBox.margin>
+                          <Insets top="30.0" />
+                        </HBox.margin>
+                        <font>
+                          <Font name="Tahoma Bold" size="14.0" />
+                        </font>
+                    </Label>
+                  </children>
+              </HBox>
+              <HBox prefHeight="108.0" prefWidth="219.0">
+                  <children>
+                    <Button fx:id="helpButton" mnemonicParsing="false" onAction="#help" prefHeight="65.0" prefWidth="53.0" style="-fx-background-color: #f5112f;">
+                        <graphic>
+                          <ImageView fitHeight="66.0" fitWidth="66.0" layoutX="10.0" pickOnBounds="true" preserveRatio="true">
+                              <image>
+                                <Image url="@/images/HelpButton.png" />
+                              </image>
+                          </ImageView>
+                        </graphic>
+                        <HBox.margin>
+                          <Insets left="8.0" top="10.0" />
+                        </HBox.margin>
+                    </Button>
+                    <Label text="Information" textFill="WHITE">
+                        <HBox.margin>
+                          <Insets top="30.0" />
+                        </HBox.margin>
+                        <font>
+                          <Font name="Tahoma Bold" size="14.0" />
+                        </font>
+                    </Label>
+                  </children>
+              </HBox>
+              <HBox prefHeight="110.0" prefWidth="211.0">
+                  <children>
+                  <Button fx:id="messageButton" mnemonicParsing="false" onAction="#message" style="-fx-background-color: #f5112f;">
+                      <graphic>
+                        <ImageView fitHeight="66.0" fitWidth="66.0">
+                            <image>
+                              <Image url="@/images/MessageButton.png" />
+                            </image>
+                        </ImageView>
+                      </graphic>
+                  </Button>
+                    <Label text="Messages" textFill="WHITE">
+                        <HBox.margin>
+                          <Insets top="30.0" />
+                        </HBox.margin>
+                        <font>
+                          <Font name="Tahoma Bold" size="14.0" />
+                        </font>
+                    </Label>
+                  </children>
+                  <VBox.margin>
+                    <Insets left="8.0" />
+                  </VBox.margin>
+              </HBox>
+            </children>
+        </VBox>
+      </left>
+      <center>
+        <VBox>
+          <children>
+            <HBox>
+              <VBox>
+                <HBox styleClass="scrollerContainer">
+                  <children>
+                    <ScrollPane fitToHeight="false" fitToWidth="true" prefHeight="446.0" prefWidth="1062.0" styleClass="scroller">
+                      <VBox fx:id="dinnerLists" prefHeight="522.0" prefWidth="1058.0">
+                        <!-- <Button styleClass="scrollerButton" text="Week 1 Dinner List" wrapText="true" onAction="#onDinnerClick"></Button>
+                        <Button styleClass="scrollerButton" text="Week 2 Dinner List" wrapText="true" onAction="#onDinnerClick"></Button>
+                        <Button styleClass="selectedDinner, scrollerButton" text="Week 3 Dinner List" wrapText="true" onAction="#onDinnerClick"></Button> -->
+                        <VBox styleClass="noDinnersNotifyContainer">
+                          <Label styleClass="noDinnersNotify" text="No dinner lists to display :(" />
+                        </VBox>
+                      </VBox>
+                    </ScrollPane>
+                  </children>
+                </HBox>
+                <Button mnemonicParsing="false" onAction="#createNew" styleClass="buttonDinnerNew" text="Create a new dinner list" textFill="WHITE" />
+              </VBox>
+              <VBox fx:id="dayList" styleClass="dayList">
+                <children>
+                  <Button onAction="#onSelectDay" styleClass="day" text="Monday" />
+                  <Button onAction="#onSelectDay" styleClass="day" text="Tuesday" />
+                  <Button onAction="#onSelectDay" styleClass="day" text="Wednesday" />
+                  <Button onAction="#onSelectDay" styleClass="day" text="Thursday" />
+                  <Button onAction="#onSelectDay" styleClass="day" text="Friday" />
+                  <Button onAction="#onSelectDay" styleClass="day" text="Saturday" />
+                  <Button onAction="#onSelectDay" styleClass="day" text="Sunday" />
+                </children>
+              </VBox>
+
+              <VBox styleClass="dayDinners">
+                <!-- <MenuButton text="Options">
+                  <items>
+                    <MenuItem text="Option 1" />
+                    <MenuItem text="Option 2" />
+                    <MenuItem text="Option 3" />
+                  </items>
+                </MenuButton> -->
+                <Label fx:id="selectedDay" styleClass="selectedDay" text="Select a day" />
+                <VBox fx:id="dayDinnerContainer" styleClass="dayDinnerContainer">
+                  <!-- <VBox styleClass="meal">
+                    <Label styleClass="dinnerName" text="- Amogus Happy Meal"/>
+                    <HBox styleClass="recipe">
+                      <Label text="Starter:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Drink"/>
+                    </HBox>
+                    <HBox styleClass="recipe">
+                      <Label text="Main:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Burger"/>
+                    </HBox>
+                    <HBox styleClass="recipe">
+                      <Label text="Dessert:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Feet"/>
+                    </HBox>
+                  </VBox>
+
+                  <VBox styleClass="meal">
+                    <Label styleClass="dinnerName" text="- Amogus Happy Meal"/>
+                    <HBox styleClass="recipe">
+                      <Label text="Starter:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Drink"/>
+                    </HBox>
+                    <HBox styleClass="recipe">
+                      <Label text="Main:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Burger"/>
+                    </HBox>
+                    <HBox styleClass="recipe">
+                      <Label text="Dessert:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Feet"/>
+                    </HBox>
+                  </VBox>
+
+                  <VBox styleClass="meal">
+                    <Label styleClass="dinnerName" text="- Amogus Happy Meal"/>
+                    <HBox styleClass="recipe">
+                      <Label text="Starter:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Drink"/>
+                    </HBox>
+                    <HBox styleClass="recipe">
+                      <Label text="Main:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Burger"/>
+                    </HBox>
+                    <HBox styleClass="recipe">
+                      <Label text="Dessert:" styleClass="recipeTitle"/>
+                      <Label styleClass="recipeName" text="Amogus Feet"/>
+                    </HBox>
+                  </VBox> -->
+                  <VBox styleClass="noRecipes">
+                    <Label styleClass="noLabel" text="No dinners available this day :(" />
+                  </VBox>
+                </VBox>
+        </VBox> 
+            </HBox>
+          </children>
+        </VBox>
+      </center>
+    </BorderPane>
+  </children>
+</AnchorPane>
